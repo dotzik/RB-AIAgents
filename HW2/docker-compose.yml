@@ -43,7 +43,7 @@ services:
   # n8n — integrační nástroj, kterému přibyla AI.
   # ---------------------------------------------------------------------------
   n8n:
-    image: n8nio/n8n:2.38.3@sha256:4b76b9c5a69dc1c0f26bedd21b4e281ac2c84bd88d33857487b9e63dd0a42e87
+    image: n8nio/n8n:3.4.1@sha256:95f4fabd308669b35761ccf5b0d0a63526da06135e7e44d19d14694dbfd340be
     container_name: hw2-n8n
     restart: unless-stopped
     environment:
